@@ -1,1 +1,18 @@
-All assignments will be posted here somehow...
+# Setup how-to
+
+- Signup for github account if you don't have one!
+- Fork this repo
+- Make a folder for our class on your computer
+- Clone both the repo and the wiki inside that folder on your computer
+- Add a branch for your personal work
+  - `git checkout -b` _your_branch_name_ (-b means add a new branch)
+- Add the upstream location:
+  - `git remote add upstream https://github.com/aaronsherwood/artintel`
+- Check remote locations:
+  - `git remote -v`
+- Merge new examples I might add during the semester to your master branch:
+  - `git fetch upstream`
+  - `git checkout master`
+  - `git merge upstream/master`
+- Do all you work on your personal branch, not master:
+  - `git checkout yourbranch`  
