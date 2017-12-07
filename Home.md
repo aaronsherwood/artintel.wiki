@@ -1,1 +1,1 @@
-Welcome to the artintel wiki!
+Post links to your documentation and blog posts here.
