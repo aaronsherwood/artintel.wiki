@@ -1,4 +1,6 @@
-# Setup how-to
+# Class Workflow
+
+## Github setup and general use
 
 - Signup for github account if you don't have one!
 - Fork this repo
@@ -15,4 +17,11 @@
   - `git checkout master`
   - `git merge upstream/master`
 - Do all you work on your personal branch, not master:
-  - `git checkout yourbranch`  
+  - `git checkout yourbranch` 
+- Push your work to github:
+  - `git add -A`
+  - `git commit -m "your commit message"`
+  - `git push origin yourbranch`
+
+## Assignment Documentation
+All production assignments should be documented. This 
